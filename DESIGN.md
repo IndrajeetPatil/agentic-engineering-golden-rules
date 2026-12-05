@@ -135,7 +135,6 @@ Section (`#`) slides centre an italic lowercase title, a short gold hairline, an
 - **Cards:** `.card` with `.card-stone` (stone background, ink text) or `.card-ink` (ink background, ivory text, gold eyebrow), placed in a `.card-grid .card-grid-2` stage. Each card opens with an `.eyebrow` and a `.card-title`.
 - **Prompt example:** `.prompt-example` with a `.prompt-label` quotes a prompt beneath an illustration, between the stage and the footer.
 - **Tabset:** `.stack-tabs` on a Quarto `.panel-tabset` places square tabs above the stage; each tab pane carries its own illustration and `.source`.
-- **Icons:** `.deck-icon` mask spans, linked through `.deck-icon-link` in `.closing-links`.
 
 ## Illustrations
 
