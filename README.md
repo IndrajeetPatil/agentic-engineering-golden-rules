@@ -23,7 +23,7 @@ The slides can be seen here:<br>
 <https://www.indrapatil.com/agentic-engineering-golden-rules/>
 
 <a href="https://www.indrapatil.com/agentic-engineering-golden-rules/" target="_blank" rel="noopener noreferrer">
-<img src="media/social-media-card.webp" alt="Title slide reading Golden Rules for Agentic Engineering" width="600"/>
+<img src="media/social-media-card.png" alt="Title slide reading Golden Rules for Agentic Engineering" width="600"/>
 </a>
 
 ## Running locally

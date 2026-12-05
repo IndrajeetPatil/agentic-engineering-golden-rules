@@ -41,7 +41,7 @@ author-meta: "Indrajeet Patil"
 date-meta: "2026-10-08"
 lang: "en"
 dir: "ltr"
-image: "media/social-media-card.webp"
+image: "media/social-media-card.png"
 image-alt: "Preview image for a presentation about golden rules for agentic engineering"
 canonical-url: "https://www.indrapatil.com/agentic-engineering-golden-rules/"
 jupyter: python3
