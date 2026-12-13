@@ -290,7 +290,8 @@ corrections, and contradictory instructions accumulate as context grows, then
 lead an agent to miss a current requirement or revive a rejected approach. A
 battery gauge represents usable context draining from 100% as recall degrades.
 Its companion `session-hygiene.webp` shows focused related work, isolated
-parallel tasks, and durable repository knowledge as ways to keep context useful.
+parallel tasks, durable repository knowledge, and subagents with separate context
+windows as ways to keep context useful.
 
 ## Agentic stack diagrams
 
@@ -400,11 +401,16 @@ BOTTOM of the RIGHT panel: three large readable steps connected left to right wi
 
 ## session-hygiene.webp
 
-The second session-hygiene slide shows three ways to manage context: keep a
+The second session-hygiene slide shows four ways to manage context: keep a
 focused task coherent with a related follow-up, isolate parallel work in
-separate Git worktrees, and save durable conventions, decisions, and lessons
-in `AGENTS.md` for future sessions. Each panel connects the practice to less
-noise and better recall.
+separate Git worktrees, save durable conventions, decisions, and lessons in
+`AGENTS.md`, and spawn subagents for bounded tasks. Subagents keep detailed
+exploration in their own context windows and return concise findings to the
+main agent. “Less noise, better recall” appears only as the slide subtitle.
+
+```text
+Create a four-column presentation illustration. Use session-hygiene.webp as a style reference and agent-autonomy.webp as a palette brightness reference only. Use the deck’s editorial pen-and-ink style, friendly robots, Bodoni/Didot-like serif headings, Montserrat-like labels, bright ivory #fdfaf3 canvas, very pale stone panels, near-black #141414 text and linework. Landscape about 2:1, four equal columns, comfortably legible at 1160px wide. No overall title or subtitle. No bottom braces or repeated captions. "Less noise, better recall" belongs only in the slide subtitle. Show four practices, in order: "Keep a session coherent", "Separate parallel work", "Save durable knowledge", "Spawn subagents". Column 1: human and robot share focused task context, with labels "Focused task" and "Related follow-up" joined by an arrow. Column 2: robot working in separate "Worktree A" and "Worktree B" windows. Column 3: robot saving a document titled "AGENTS.md", labels "Conventions", "Decisions", "Lessons". Column 4: a main robot labelled "Main agent" delegates bounded tasks to two smaller robots labelled collectively "Subagents"; arrows go down from main agent to the two subagents, and a return arrow labelled "Concise findings" goes back to the main agent. Under these drawings one unboxed caption "Keep main context lean". Illustrate separate subagent context with small document stacks beside only the subagents. Large headings aligned at top, coherent equal visual weight across four panels, no coloured panel edges or accent bars, use faint panel fills or neutral hairline separators. No decorative rays, whiskers, sparkles, radiating accent strokes, gradients, watermark, extra text, or dense shading. Do not copy the second image's text or content.
+```
 
 ## meta-automation-combined.webp
 
