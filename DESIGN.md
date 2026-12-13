@@ -143,6 +143,7 @@ Section (`#`) slides centre an italic lowercase title, a short gold hairline, an
 - The step-by-step checklist for generating or changing artwork lives in [media/README.md](media/README.md).
 - Artwork follows the restrained editorial style of `media/devex-agentex.webp`, `media/one-command-setup.webp`, `media/session-hygiene.webp`, and `media/know-thy-tools.webp`; use `media/agent-autonomy.webp` as the palette reference for canvas and panel brightness. Use a bright ivory (`#fdfaf3`) canvas and very pale warm-stone (`#e9e5db`) panels, with subtle contrast between them.
 - Keep every canvas and large panel background light so the artwork pops against the slide; use no dark or brown-dominant backgrounds. Keep the overall value light and reserve near-black for linework and text; avoid dense shadows. Avoid painterly or photoreal scenes, saturated colour, and decorative green checks.
+- Never include decorative whiskers, attention rays, sparkles, or radiating accent strokes around objects. Keep only meaningful contours, connectors, and arrows; decoration must not compete with the diagram.
 - Wide artwork (around 2:1 or wider) suits the stage best; anything narrower than 16:9 leaves empty space at the sides.
 
 ## Do's and Don'ts
