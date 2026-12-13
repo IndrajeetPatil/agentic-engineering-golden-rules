@@ -58,6 +58,9 @@ lists the other recipes.
   fills, and compare new art with the references at slide size. Keep large
   backgrounds light enough to match that example; retain colour accents only
   for small semantic details.
+  Never include decorative whiskers, attention rays, sparkles, or radiating
+  accent strokes around objects; they distract from the diagram. Keep only
+  meaningful contours, connectors, and arrows.
   The artwork must not repeat the slide title or subtitle verbatim. Keep any
   necessary bottom caption unboxed and free of flanking horizontal rules, at a
   readable size. Use a concise subtitle for the key takeaway and let the

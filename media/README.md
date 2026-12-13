@@ -18,7 +18,9 @@ slide layout and palette are specified in [DESIGN.md](../DESIGN.md).
    `session-hygiene.webp`, and `know-thy-tools.webp`: restrained editorial pen
    and ink, square-cornered panels, sparse shading, and no painterly or
    photoreal scenes, saturated colour, dark backgrounds, emoji, logos, or
-   watermarks.
+   watermarks. Never include decorative whiskers, attention rays, sparkles,
+   or radiating accent strokes around objects; keep only meaningful contours,
+   connectors, and arrows.
 
 4. **Text:** never repeat the slide title or lede, and add no overall title
    inside the art. Keep labels short, readable at slide size, and accurate.
@@ -31,7 +33,10 @@ slide layout and palette are specified in [DESIGN.md](../DESIGN.md).
    prompt section for the file below.
 
 7. **Verify:** run `just render` and compare the slide with its neighbours at
-   slide size; the artwork should fill the stage without clipping.
+   slide size; the artwork should fill the stage without clipping. Check that
+   every connector terminates at the intended object, with a small consistent
+   gap, rather than floating in whitespace or stopping at a panel border.
+   Keep routes clear of labels and unrelated diagram elements.
 
 ## Style notes
 
@@ -52,6 +57,46 @@ docs. Final assets are WebP, trimmed with `just trim-art`; the prompts below
 describe the generation canvas before trimming. The social card is the deck's
 typography and palette reference. The social card already matched the theme
 and was retained.
+
+## Clean illustration silhouettes
+
+All illustrations used by the deck have clean silhouettes without decorative
+whiskers or attention rays. Use the matching asset as the sole edit target with
+this built-in image-generation prompt and its asset-specific constraint below.
+Keep functional symbols such as the audio waveform, VPN signal arcs, clock
+ticks, chip pins, question marks, and diagram connectors.
+
+```text
+Use case: precise-object-edit. Remove all decorative whiskers, attention rays,
+sparkles, and disconnected radiating accent strokes around objects. Replace
+removed marks with the matching flat background; do not add marks elsewhere.
+Preserve every word verbatim, font sizes, arrangement, aspect ratio, colours,
+meaningful object contours, expressions, icons, screen contents, panel
+boundaries, functional connectors and arrowheads, and bottom captions. Keep
+the existing bright ivory #fdfaf3 background, pale stone panels, near-black
+editorial pen-and-ink linework, serif headings, and sans-serif labels. Change
+only decorative whisker and attention-ray marks; no redesign, box removal,
+text alteration, added objects, or simplification of the content. No decorative
+rays anywhere in the output.
+```
+
+| Asset | Asset-specific constraint |
+| --- | --- |
+| `one-command-setup.webp` | Remove the gold rays around the happy human's raised thumb and the happy robot's head and thumb. Preserve the left panel's question marks and complete ten-step checklist. |
+| `deterministic-tooling.webp` | Remove the gold rays around the calm robot's head. Preserve the left panel's question marks, tangled cables, dashed arrows, and examples, all seven harness labels, and every output card, including human review. |
+| `context-rot.webp` | Remove the gold rays beside the left robot and above the current-requirement card, and the black rays beside the right robot. Preserve the question mark, battery gauge, percentages, arrows, cards, and labels. |
+| `session-hygiene.webp` | Remove the gold rays around the left speech bubble and the middle and right robots. Preserve workflow arrows, braces beneath panels, all three panels, and their labels. |
+| `common-artefacts.webp` | Remove rays beside the four document icons; preserve the exact paths, line breaks, and descriptions. |
+| `prepare-codebase-for-agents.webp` | Remove rays around people, robots, code stacks, and the orderly repository; preserve dashed copying arrows, branch structures, tangled cables, checks, and labels. |
+| `define-done.webp` | Remove rays around robots, the goal sheet, UI cursor, and Test A/Test B cards; preserve bug legs, clock ticks, status symbols, requirements, comparison arrows, and charts. |
+| `know-thy-tools.webp` | Remove rays around robots, the UI cursor, and the speaker, and sparkles near the artwork; preserve the audio waveform, microphone, arrows, icons, ellipsis, CLI names, commands, and captions. |
+| `model-change-maintenance.webp` | Remove rays beside chips, documents, windows, robots, and thumbs-up gestures; preserve chip pins, bullets, strike-throughs, code labels, arrows, brackets, and the three-column flow. |
+| `sdlc-bottlenecks.webp` | Remove gold rays around people, robots, queues, and the rocket; preserve expressions, sweat droplets, Review and Verify queues, directional arrows, exhaust, and stage labels. |
+| `agent-autonomy.webp` | Remove rays around the autonomy slider and mouse hand; preserve the cursor, permissions, toggles, all three panels, product names, commands, architecture, trade-offs, and arrows. |
+| `guardrails-autonomy.webp` | Remove rays beside the deletion document, blocked branch node, and laptop; preserve VPN signal arcs, crosses, branches, padlock, isolated environments, toggles, arrows, and checks. |
+| `software-factory.webp` | Remove black rays beside Change request, UI screenshots, and the completed Web App button; preserve labels, seven panels, fix/retry loop, approval icons, diff markers, quality checklist, and connectors. |
+| `constituents-of-success.webp` | Remove rays above the quality-gate badge and guidance card; preserve all five panels, operators, arrows, shields, checks, status symbols, and bottom connector. |
+| `giga-factory.webp` | Remove rays above the chimney, daemon status dot, agents, and maintainer; preserve the factory, daemon loop, conveyor flow, status circles, checks, Next project branches, ellipsis, and labels. |
 
 ## common-artefacts.webp
 
@@ -264,10 +309,10 @@ labels. Convert each output with `cwebp -q 90`.
 Use case: infographic-diagram. Asset type: new landscape 16:9 teaching illustration for a Quarto slide, about 1800x1000. Reference image is style only, not an edit target.
 Create a precise explanatory architecture diagram of Anthropic's coding stack. Refined editorial style matching reference: flat ivory #fdfaf3 canvas, stone #e9e5db square panels, near-black #141414 pen-and-ink linework and text, gold #dac284 thin borders only. Bodoni/Didot serif headings and clear Montserrat-like labels. No bright colours, gradients, rounded cards, shadows, watermark, or overall slide title. Sparse large text readable when projected at 880px. Friendly small robot, thin directional arrows.
 COMPOSITION: left 22% is an illustrated desktop monitor with label "Desktop app" and application name "Claude Desktop". A right-pointing arrow labelled "Task" leads to a large central outlined container occupying middle 55%, labelled at top "Harness · Claude Code CLI", with subtitle "Context · permissions · execution".
-Inside harness a small robot at upper centre with heading "Agent" and subtitle "Model + harness in a loop". Below are two equal stone boxes: LEFT has brain icon heading "LLM" and label "Claude"; RIGHT has terminal and file icons heading "Tools" and label "Read · edit · shell". Connect LLM to Tools with top rightward arrow labelled "Tool call"; connect Tools back to LLM with bottom leftward arrow labelled "Result". Keep arrows and labels non-overlapping. Small caption below pair: "Model requests. Harness executes." These two directional arrows depict tool-calling.
-Rightmost 18% outside harness is a small server building illustration labelled "Model provider" and "Anthropic", linked by a thin two-way line to LLM box routed below harness, with label "Model API". Do NOT imply tools execute inside the model provider. The agent is the working system encompassing model and harness, not a separate model or provider. Desktop is an interface to Claude Code CLI, not the LLM.
+Inside harness a small robot at upper centre with heading "Agent" and subtitle "Model + harness in a loop". Below are two unboxed groups on the harness's ivory canvas: LEFT has brain icon heading "LLM" and label "Claude"; RIGHT has terminal and file icons heading "Tools" and label "Read · edit · shell". Connect LLM to Tools with top rightward arrow labelled "Tool call"; connect Tools back to LLM with bottom leftward arrow labelled "Result". Keep arrows and labels non-overlapping. Small caption below pair: "Model requests. Harness executes." These two directional arrows depict tool-calling.
+Rightmost 18% outside harness is a small server building illustration labelled "Model provider" and "Anthropic", linked by a thin two-way line anchored beside the left edge of the brain icon and beneath the bottom centre of the server icon, with label "Model API". Route the left segment down to the left of the LLM labels, then across below the harness and up inside the provider panel to the server. Keep small, consistent gaps at the icon contours; do not terminate at panel borders or in empty space. Keep the route clear of all text and the tool-call loop. Do NOT imply tools execute inside the model provider. The agent is the working system encompassing model and harness, not a separate model or provider. Desktop is an interface to Claude Code CLI, not the LLM.
 Place the exact caption "Task → model → tool → result → repeat" centred below the diagram, unboxed and without horizontal rules. Use large, readable type and generous ivory whitespace.
-No vendor logos necessary; use original editorial icons. All text verbatim and spelt correctly. Generous whitespace.
+No vendor logos necessary; use original editorial icons. Never include decorative whiskers, attention rays, sparkles, or radiating accent strokes around the monitor, robot, brain, tools, server stack, or any other object. Keep meaningful object contours, connectors, and arrows. All text verbatim and spelt correctly. Generous whitespace.
 ```
 
 | Variant        | Vendor-specific labels                                                                                                                           |
@@ -289,8 +334,31 @@ does not switch the Copilot harness to Claude Code CLI. Sources are the official
 [GitHub Copilot App](https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app)
 documentation.
 
-Final built-in image edit: label the desktop application “GitHub Copilot App”.
-Preserve the shared composition, light palette, and all other diagram labels.
+The desktop application in the Copilot diagram is labelled “GitHub Copilot App”.
+All three diagrams have clean silhouettes without decorative whiskers or
+attention rays. The LLM and Tools groups sit directly on the harness canvas
+without inner boxes; the outer harness boundary groups them. The model-access
+connector ends at the brain and server icons, crossing the panel boundaries
+without treating those borders as endpoints. Use each matching vendor asset
+as the edit target with this shared built-in image-generation prompt:
+
+```text
+Use case: precise-object-edit. Keep the LLM and Tools groups unboxed and remove
+all decorative whiskers, attention rays, sparkles, and radiating accent strokes.
+Anchor the two-way model-access connector beside the LEFT edge of the brain
+icon, with a right-pointing arrowhead, and immediately beneath the bottom
+centre of the server stack, with an upward-pointing arrowhead. Leave a small,
+consistent gap at each icon contour. From the brain, run a short horizontal
+segment left, turn down to the left of the LLM labels, run across below the
+harness, and turn up inside the provider panel to the server itself. Never
+terminate at a panel border or leave an arrowhead floating below its object.
+Keep the line clear of labels, the tool-call loop, and captions. Preserve the
+connector label exactly: Model API for Anthropic and OpenAI, or Model access
+via Copilot for GitHub Copilot. Preserve every other label verbatim, font size,
+icon position, panel outline, tool-call arrow, and caption. Keep the existing
+wide composition, bright ivory #fdfaf3 palette, pale stone panels, near-black
+editorial pen-and-ink linework, serif headings, and sans-serif labels.
+```
 
 ## Shared style prompt
 
@@ -303,7 +371,7 @@ palette and typography reference when useful. Apply this shared style prompt
 followed by the asset-specific instructions below.
 
 ```text
-Restyle into the deck's restrained editorial illustration style shown in the four supplied reference images: a flat, bright ivory #fdfaf3 canvas, light warm-stone #e9e5db panels, fine near-black #141414 pen-and-ink linework, restrained gold #dac284 hairlines and accents, and dark brown #7d6020 only for readable emphasis. Keep every canvas and large panel background light so the artwork pops against the slide; never use a dark or brown-dominant background. Use elegant Bodoni/Didot-like serif headings, legible Montserrat-like labels, simple friendly human and robot figures, sparse shading, and generous whitespace. Match the references' line weight, palette, panel geometry, and visual simplicity. Avoid painterly or photoreal scenes, heavy washes, rounded peach panels, decorative green checks, gradients, glossy 3D, heavy shadows, and excessive decoration. Keep the original conceptual message and visual metaphor. Do not repeat the slide title or subtitle verbatim. Keep any useful bottom caption unboxed and unflanked by rules. Landscape 16:9 composition. No watermark.
+Restyle into the deck's restrained editorial illustration style shown in the four supplied reference images: a flat, bright ivory #fdfaf3 canvas, light warm-stone #e9e5db panels, fine near-black #141414 pen-and-ink linework, restrained gold #dac284 hairlines and accents, and dark brown #7d6020 only for readable emphasis. Keep every canvas and large panel background light so the artwork pops against the slide; never use a dark or brown-dominant background. Use elegant Bodoni/Didot-like serif headings, legible Montserrat-like labels, simple friendly human and robot figures, sparse shading, and generous whitespace. Match the references' line weight, palette, panel geometry, and visual simplicity. Avoid painterly or photoreal scenes, heavy washes, rounded peach panels, decorative green checks, gradients, glossy 3D, heavy shadows, and excessive decoration. Never include decorative whiskers, attention rays, sparkles, or radiating accent strokes around objects; keep only meaningful contours, connectors, and arrows. Keep the original conceptual message and visual metaphor. Do not repeat the slide title or subtitle verbatim. Keep any useful bottom caption unboxed and unflanked by rules. Landscape 16:9 composition. No watermark.
 ```
 
 ## devex-agentex.webp
@@ -322,7 +390,7 @@ reference; it remains available in Git history. The complete prompt follows.
 Use case: precise-object-edit.
 Asset type: landscape 16:9 presentation illustration.
 Input image 1 is the edit target: Without guardrails / With guardrails robot harness illustration.
-Keep the two-panel layout, existing confused and calm robot characters, harness metaphor and seven harness labels Formatter, Linter, Type checker, Pre-commit, CI, Sanitisers, Valgrind. Keep the left confusion examples Inconsistent style, Flaky tests, Broken assumptions, Hallucinated APIs, Failed builds. Keep professional pen-and-ink artwork, flat ivory #fdfaf3 canvas, stone #e9e5db panels, near-black #141414 ink, gold #dac284 hairline borders ONLY, dark brown #7d6020 for emphasis, elegant Bodoni/Didot headings and Montserrat-like sans-serif labels. Square corners, no glossy 3D, gradients, bright colours, or watermark.
+Keep the two-panel layout, existing confused and calm robot characters, harness metaphor and seven harness labels Formatter, Linter, Type checker, Pre-commit, CI, Sanitisers, Valgrind. Keep the left confusion examples Inconsistent style, Flaky tests, Broken assumptions, Hallucinated APIs, Failed builds. Keep professional pen-and-ink artwork, flat ivory #fdfaf3 canvas, stone #e9e5db panels, near-black #141414 ink, gold #dac284 hairline borders ONLY, dark brown #7d6020 for emphasis, elegant Bodoni/Didot headings and Montserrat-like sans-serif labels. Square corners, no glossy 3D, gradients, bright colours, decorative whiskers, attention rays, sparkles, or watermark.
 Primary request: show that deterministic checks establish configured gates passing, with human review still needed to assess the problem and experience. Change ONLY the three output cards and the bottom strip within the RIGHT panel, with minor reflow to keep them legible; preserve the left panel and harness.
 RIGHT top output card: heading exactly "Consistent style". Simple restrained code-format icon and two short symbolic code lines; no invented metrics.
 RIGHT middle output card: heading exactly "Configured gates pass". Two readable checklist labels exactly "Tests" and "Types & build", each with plain near-black ticks. Remove invented 102 / 102 passing, Coverage 92%, and No critical issues.
@@ -478,7 +546,7 @@ following prompt.
 ```text
 Use case: productivity-visual. Asset type: two-panel presentation illustration for "Improve developer experience: in practice". Use `devex-agentex.webp`, `session-hygiene.webp`, and `know-thy-tools.webp` as visual references only; use the social card only as a supplementary palette and typography reference. Create a NEW landscape 16:9 illustration matching their airy ivory and stone backgrounds, near-black fine pen-and-ink linework, restrained gold accents, simple friendly figures, square light panels, Bodoni/Didot-like serif headings, and readable Montserrat-like sans-serif body text. Avoid painterly rendering, rounded peach panels, bright decorative colours, glossy 3D, gradients, and watermark.
 Primary message: a detailed manual project-setup procedure is confusing for both a human developer and a coding agent; encapsulating that procedure in make setup gives both the same simple, reliable entry point.
-Composition: two equal side-by-side panels. At LEFT, heading exactly "Manual setup". A large project instruction sheet labelled exactly "Project setup" shows this detailed numbered checklist in readable dark text: "1. Install the required runtime", "2. Create a virtual environment", "3. Install project dependencies", "4. Configure environment variables", "5. Install the Git hooks", "6. Start the local services", "7. Apply database migrations", "8. Load development fixtures", "9. Check tool versions", "10. Verify the setup". Below or beside the sheet, a human developer and a friendly small robot coding agent BOTH visibly look confused and overwhelmed: furrowed brows, puzzled expressions, a few subtle question marks. At RIGHT, heading exactly "One command". Show ONE clean document labelled exactly "AGENTS.md". That document has only ONE instruction, exactly "run `make setup`". Render make setup in very legible monospace, with the lowercase word run before it; the backticks may be literal Markdown characters because this is a Markdown instruction file. No other instructions, code, checklist, or labels inside the right document. Below or beside it, the SAME human developer and the SAME robot BOTH visibly happy, relaxed, and confident, smiling with a small celebratory thumbs-up gesture. Make the contrast between both pairs of expressions unmistakable, while retaining professional editorial restraint. Keep all four characters large enough to read from the back of a room. Warm stone panels on flat ivory #fdfaf3; near-black #141414 text; gold #dac284 for fine borders and separators and dark brown #7d6020 for occasional emphasis. Text must be accurate and clear. Do not add Makefile source code, terminal code blocks, additional commands, overall slide title, or a footer slogan.
+Composition: two equal side-by-side panels. At LEFT, heading exactly "Manual setup". A large project instruction sheet labelled exactly "Project setup" shows this detailed numbered checklist in readable dark text: "1. Install the required runtime", "2. Create a virtual environment", "3. Install project dependencies", "4. Configure environment variables", "5. Install the Git hooks", "6. Start the local services", "7. Apply database migrations", "8. Load development fixtures", "9. Check tool versions", "10. Verify the setup". Below or beside the sheet, a human developer and a friendly small robot coding agent BOTH visibly look confused and overwhelmed: furrowed brows, puzzled expressions, a few subtle question marks. At RIGHT, heading exactly "One command". Show ONE clean document labelled exactly "AGENTS.md". That document has only ONE instruction, exactly "run `make setup`". Render make setup in very legible monospace, with the lowercase word run before it; the backticks may be literal Markdown characters because this is a Markdown instruction file. No other instructions, code, checklist, or labels inside the right document. Below or beside it, the SAME human developer and the SAME robot BOTH visibly happy, relaxed, and confident, smiling with a small celebratory thumbs-up gesture. Make the contrast between both pairs of expressions unmistakable, while retaining professional editorial restraint. Keep all four characters large enough to read from the back of a room. Warm stone panels on flat ivory #fdfaf3; near-black #141414 text; gold #dac284 for fine borders and separators and dark brown #7d6020 for occasional emphasis. Text must be accurate and clear. Do not add Makefile source code, terminal code blocks, additional commands, overall slide title, a footer slogan, decorative whiskers, attention rays, or sparkles. Express confidence through the characters, without radiating accent strokes.
 ```
 
 ## guardrails-autonomy.webp

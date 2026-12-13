@@ -120,7 +120,7 @@ Engineering rigour depends on the work. Throwaway proofs of concept, demos, and 
 
 ### Anthropic
 
-![](media/agentic-stack-anthropic.webp){.illustration width="1639" height="895" fig-alt="Anthropic example. Claude Desktop sends a task to the Claude Code CLI harness, which manages context, permissions, and execution. The agent is a Claude language model working with that harness in a loop. The model requests a tool call; the harness runs read, edit, or shell tools and returns their results to the model. Anthropic provides the model through its API. The diagram shows responsibilities, not where processes run."}
+![](media/agentic-stack-anthropic.webp){.illustration width="1697" height="927" fig-alt="Anthropic example. Claude Desktop sends a task to the Claude Code CLI harness, which manages context, permissions, and execution. The agent is a Claude language model working with that harness in a loop. The model requests a tool call; the harness runs read, edit, or shell tools and returns their results to the model. Anthropic provides the model through its API. The diagram shows responsibilities, not where processes run."}
 
 ::: {.source}
 [Claude Code architecture](https://code.claude.com/docs/en/how-claude-code-works) · [Desktop interface](https://code.claude.com/docs/en/desktop)
@@ -128,7 +128,7 @@ Engineering rigour depends on the work. Throwaway proofs of concept, demos, and 
 
 ### OpenAI
 
-![](media/agentic-stack-openai.webp){.illustration width="1639" height="894" fig-alt="OpenAI example. The ChatGPT desktop app sends a task to the Codex CLI harness, which manages context, permissions, and execution. The agent is a GPT language model working with that harness in a loop. The model requests a tool call; the harness runs read, edit, or shell tools and returns their results to the model. OpenAI provides the model through its API. The diagram shows responsibilities, not where processes run."}
+![](media/agentic-stack-openai.webp){.illustration width="1698" height="926" fig-alt="OpenAI example. The ChatGPT desktop app sends a task to the Codex CLI harness, which manages context, permissions, and execution. The agent is a GPT language model working with that harness in a loop. The model requests a tool call; the harness runs read, edit, or shell tools and returns their results to the model. OpenAI provides the model through its API. The diagram shows responsibilities, not where processes run."}
 
 ::: {.source}
 [Codex CLI](https://developers.openai.com/blog/codex-as-a-platform) · [Model instructions](https://developers.openai.com/api/reference/resources/responses/methods/create) · [Desktop interface](https://learn.chatgpt.com/docs/app)
@@ -136,7 +136,7 @@ Engineering rigour depends on the work. Throwaway proofs of concept, demos, and 
 
 ### GitHub
 
-![](media/agentic-stack-copilot.webp){.illustration width="1638" height="891" fig-alt="GitHub Copilot example, using a Claude model. The GitHub Copilot App sends a task to the GitHub Copilot CLI harness, which manages context, permissions, and execution. The agent is the selected Claude language model working with that harness in a loop. The model requests a tool call; the harness runs read, edit, or shell tools and returns their results to the model. Anthropic develops the model; GitHub Copilot provides model access. Selecting Claude does not switch to the Claude Code CLI harness. The diagram shows responsibilities, not where processes run."}
+![](media/agentic-stack-copilot.webp){.illustration width="1701" height="925" fig-alt="GitHub Copilot example, using a Claude model. The GitHub Copilot App sends a task to the GitHub Copilot CLI harness, which manages context, permissions, and execution. The agent is the selected Claude language model working with that harness in a loop. The model requests a tool call; the harness runs read, edit, or shell tools and returns their results to the model. Anthropic develops the model; GitHub Copilot provides model access. Selecting Claude does not switch to the Claude Code CLI harness. The diagram shows responsibilities, not where processes run."}
 
 ::: {.source}
 [GitHub Copilot App](https://docs.github.com/en/copilot/concepts/copilot-surfaces/github-copilot-app) · [Supported models](https://docs.github.com/en/copilot/reference/ai-models/supported-models)
@@ -162,7 +162,7 @@ Across these examples, the labels change while the responsibilities remain compa
 
 [Plain-text files that tell agents how a project works.]{.lede}
 
-![](media/common-artefacts.webp){.illustration width="1608" height="805" fig-alt="Four equal cards in a symmetrical grid show common coding-agent files: AGENTS.md for repository guidance; .agents/skills/<skill-name>/SKILL.md for reusable workflow instructions, with related scripts, references, templates, and assets in the same panel; DESIGN.md for project design decisions; and .github/prompts/<prompt-name>.prompt.md for reusable focused GitHub Copilot tasks."}
+![](media/common-artefacts.webp){.illustration width="1772" height="887" fig-alt="Four equal cards in a symmetrical grid show common coding-agent files: AGENTS.md for repository guidance; .agents/skills/<skill-name>/SKILL.md for reusable workflow instructions, with related scripts, references, templates, and assets in the same panel; DESIGN.md for project design decisions; and .github/prompts/<prompt-name>.prompt.md for reusable focused GitHub Copilot tasks."}
 
 ::: {.source}
 [Codex AGENTS.md](https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex) · [Google Labs DESIGN.md](https://github.com/google-labs-code/design.md) · [GitHub prompt files](https://docs.github.com/en/copilot/concepts/prompting-and-context/prompt-files)
@@ -184,7 +184,7 @@ The next ten rules offer practical ways to use coding agents productively while 
 
 [Pay down technical debt before scaling agent work.]{.lede}
 
-![](media/prepare-codebase-for-agents.webp){.illustration width="1643" height="797" fig-alt="Two-panel illustration: on the left, an agent copies inconsistent naming, duplicated code, and weak checks, multiplying a tangled codebase. On the right, a person prepares clear conventions, coherent modules, and reliable checks before an agent extends the same orderly module pattern."}
+![](media/prepare-codebase-for-agents.webp){.illustration width="1801" height="873" fig-alt="Two-panel illustration: on the left, an agent copies inconsistent naming, duplicated code, and weak checks, multiplying a tangled codebase. On the right, a person prepares clear conventions, coherent modules, and reliable checks before an agent extends the same orderly module pattern."}
 
 ::: {.source}
 OpenAI, [harness engineering](https://openai.com/index/harness-engineering/)
@@ -214,7 +214,7 @@ If developers need to hunt through unclear documentation, inconsistent commands,
 
 [One setup command. The same starting point for humans and agents.]{.lede}
 
-![](media/one-command-setup.webp){.illustration width="1594" height="871" fig-alt="Two-panel illustration: on the left, a detailed ten-step project setup checklist leaves both a human developer and a coding agent confused. On the right, AGENTS.md contains a single instruction, run make setup, and the same human and agent are happy. The command encapsulates the setup procedure behind one shared entry point."}
+![](media/one-command-setup.webp){.illustration width="1697" height="927" fig-alt="Two-panel illustration: on the left, a detailed ten-step project setup checklist leaves both a human developer and a coding agent confused. On the right, AGENTS.md contains a single instruction, run make setup, and the same human and agent are happy. The command encapsulates the setup procedure behind one shared entry point."}
 
 ::: {.source}
 [AGENTS.md convention](https://agents.md/)
@@ -232,7 +232,7 @@ The work still happens; the command owns the sequence, checks prerequisites, and
 
 [Let deterministic checks catch what they can, fast.]{.lede}
 
-![](media/deterministic-tooling.webp){.illustration width="1638" height="893" fig-alt="Two-panel illustration contrasting a confused robot amid inconsistent style, flaky tests, broken assumptions, hallucinated APIs, and failed builds with a calm robot in a safety harness labelled Formatter, Linter, Type checker, Pre-commit, CI, Sanitisers, and Valgrind. Output cards show consistent style and configured gates passing for tests, types, and builds. Human review is still needed to assess requirements, behaviour, and user experience. A change flows through checks to human review."}
+![](media/deterministic-tooling.webp){.illustration width="1698" height="926" fig-alt="Two-panel illustration contrasting a confused robot amid inconsistent style, flaky tests, broken assumptions, hallucinated APIs, and failed builds with a calm robot in a safety harness labelled Formatter, Linter, Type checker, Pre-commit, CI, Sanitisers, and Valgrind. Output cards show consistent style and configured gates passing for tests, types, and builds. Human review is still needed to assess requirements, behaviour, and user experience. A change flows through checks to human review."}
 
 ::: {.notes}
 With a prepared codebase and clear shared workflows, deterministic checks make repeatable quality expectations concrete. Formatters, linter runs, type checkers, and tests give agents fast feedback and catch known classes of mistakes on every change. They cannot decide whether the work meets an unstated requirement or makes sense for users, so people still review the evidence and the work's impact.
@@ -254,7 +254,7 @@ The passing change then moves to a human reviewer, who inspects whether it meets
 
 [Define the outcome and criteria, then have the agent verify its own work.]{.lede}
 
-![](media/define-done.webp){.illustration width="1640" height="810" fig-alt="Three-panel illustration: a human gives a robot a brief containing the goal, constraints, and what stays unchanged; evidence is chosen to fit the task, reproducing and fixing a bug, inspecting a UI interaction, or measuring performance; a human and robot compare requirements with test results because both can share the same mistake. Agree the criteria, verify against them, and review the evidence."}
+![](media/define-done.webp){.illustration width="1784" height="881" fig-alt="Three-panel illustration: a human gives a robot a brief containing the goal, constraints, and what stays unchanged; evidence is chosen to fit the task, reproducing and fixing a bug, inspecting a UI interaction, or measuring performance; a human and robot compare requirements with test results because both can share the same mistake. Agree the criteria, verify against them, and review the evidence."}
 
 ::: {.source}
 Anthropic, [agent evaluations](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents)
@@ -278,7 +278,7 @@ Prescribe steps when their order matters, such as migrations, incident response,
 
 [As context grows, recall can degrade and agent output can drift.]{.lede}
 
-![](media/context-rot.webp){.illustration width="1635" height="847" fig-alt="A focused agent begins with a task and useful context. Stale assumptions, repeated corrections, and contradictory instructions accumulate as context grows. A battery gauge for usable context drains from 100% to nearly empty as recall degrades. The confused agent then misses the current requirement and revives a rejected approach."}
+![](media/context-rot.webp){.illustration width="1742" height="903" fig-alt="A focused agent begins with a task and useful context. Stale assumptions, repeated corrections, and contradictory instructions accumulate as context grows. A battery gauge for usable context drains from 100% to nearly empty as recall degrades. The confused agent then misses the current requirement and revives a rejected approach."}
 
 ::: {.source}
 Anthropic, [context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents)
@@ -294,7 +294,7 @@ This degradation is called context rot. It is a reason to manage the information
 
 [Keep each context focused, and save what should outlast the session.]{.lede}
 
-![](media/session-hygiene.webp){.illustration width="1668" height="808" fig-alt="Three practices keep context useful: a focused task can share coherent notes with a related follow-up; parallel tasks A and B work in separate Git worktrees; durable conventions, decisions, and lessons are saved in AGENTS.md for future sessions. Each panel concludes: less noise, better recall."}
+![](media/session-hygiene.webp){.illustration width="1791" height="868" fig-alt="Three practices keep context useful: a focused task can share coherent notes with a related follow-up; parallel tasks A and B work in separate Git worktrees; durable conventions, decisions, and lessons are saved in AGENTS.md for future sessions. Each panel concludes: less noise, better recall."}
 
 ::: {.source}
 Anthropic, [Claude Code best practices](https://code.claude.com/docs/en/best-practices) · [Git worktrees](https://git-scm.com/docs/git-worktree)
@@ -310,7 +310,7 @@ These habits reduce unrelated and contradictory material in the active context, 
 
 [Sometimes the unlock is a hidden tool affordance.]{.lede}
 
-![](media/know-thy-tools.webp){.illustration width="1647" height="918" fig-alt="Example affordances that users miss: Claude Code CLI voice dictation turns a spoken prompt into terminal input with /voice; Codex CLI generates and edits visual assets; GitHub Copilot CLI computer use operates GUI-only desktop apps with /computer on. An ellipsis indicates more examples, and the footer encourages reading the changelog to discover what the tools can do."}
+![](media/know-thy-tools.webp){.illustration width="1680" height="936" fig-alt="Example affordances that users miss: Claude Code CLI voice dictation turns a spoken prompt into terminal input with /voice; Codex CLI generates and edits visual assets; GitHub Copilot CLI computer use operates GUI-only desktop apps with /computer on. An ellipsis indicates more examples, and the footer encourages reading the changelog to discover what the tools can do."}
 
 ::: {.source}
 [Claude Code CLI voice](https://code.claude.com/docs/en/voice-dictation) · [Codex CLI images](https://learn.chatgpt.com/docs/image-generation) · [Copilot CLI computer use](https://docs.github.com/en/copilot/how-tos/copilot-cli/use-copilot-cli/computer-use)
@@ -369,7 +369,7 @@ Automate coordination such as gathering context, running checks, and formatting 
 
 [Speeding up one stage helps only as much as the rest allows.]{.lede}
 
-![](media/sdlc-bottlenecks.webp){.illustration width="1648" height="584" fig-alt="A left-to-right software delivery pipeline shows Plan, Code, Review, Verify, and Release. Coding agents speed up Code and create a large pull-request queue at Review, where a flustered human reviewer is buried in changes. Another queue reaches Verify, where a second flustered human struggles to check behaviour manually."}
+![](media/sdlc-bottlenecks.webp){.illustration width="2106" height="747" fig-alt="A left-to-right software delivery pipeline shows Plan, Code, Review, Verify, and Release. Coding agents speed up Code and create a large pull-request queue at Review, where a flustered human reviewer is buried in changes. Another queue reaches Verify, where a second flustered human struggles to check behaviour manually."}
 
 ::: {.source}
 [Amdahl’s law (1967)](https://doi.org/10.1145/1465482.1465560) · [DORA (2025)](https://dora.dev/research/2025/dora-report/)
@@ -401,7 +401,7 @@ The third example replaces repeated manual checks of a user journey with an end-
 
 [Delegate action, gain capacity, and choose how much control to hand over.]{.lede}
 
-![](media/agent-autonomy.webp){.illustration width="1656" height="718" fig-alt="Three equal panels show the argument for agent autonomy. First, a woman delegates three CLI tasks to an agent: create a GitHub pull request with gh pr create, publish a package with npm publish, and read Azure container logs with az container logs. Second, the same woman focuses on system architecture at a drawing board while routine work moves forward. Third, she actively sets the agent's autonomy slider, requires review, and limits access to specific repositories and actions while the agent waits at the workstation."}
+![](media/agent-autonomy.webp){.illustration width="1905" height="826" fig-alt="Three equal panels show the argument for agent autonomy. First, a woman delegates three CLI tasks to an agent: create a GitHub pull request with gh pr create, publish a package with npm publish, and read Azure container logs with az container logs. Second, the same woman focuses on system architecture at a drawing board while routine work moves forward. Third, she actively sets the agent's autonomy slider, requires review, and limits access to specific repositories and actions while the agent waits at the workstation."}
 
 ::: {.source}
 [Parasuraman et al., automation levels](https://pubmed.ncbi.nlm.nih.gov/11760769/) ·
@@ -420,7 +420,7 @@ This can keep routine work moving while the developer focuses on architecting a 
 
 [Put firm guardrails around autonomy, enforced by infrastructure.]{.lede}
 
-![](media/guardrails-autonomy.webp){.illustration width="1657" height="763" fig-alt="Two panels show infrastructure enforcing limits on agent autonomy. On the left, a Git branch diagram marks main as protected with a padlock; an agent's attempted deletion is blocked, required checks gate changes, and there is no administrator bypass. On the right, a VPN selector connects to either production or non-production, never both; the agent works in non-production while production remains isolated."}
+![](media/guardrails-autonomy.webp){.illustration width="1848" height="851" fig-alt="Two panels show infrastructure enforcing limits on agent autonomy. On the left, a Git branch diagram marks main as protected with a padlock; an agent's attempted deletion is blocked, required checks gate changes, and there is no administrator bypass. On the right, a VPN selector connects to either production or non-production, never both; the agent works in non-production while production remains isolated."}
 
 ::: {.source}
 [GitHub protected branches](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches) ·
@@ -465,7 +465,7 @@ The team that owns the repository sets the risk boundary and the rules that enfo
 
 [Each safeguard covers a gap the others leave open.]{.lede}
 
-![](media/constituents-of-success.webp){.illustration width="1761" height="575" fig-alt="An equation shows four safeguards adding up to low-touch feature delivery: quality gates for high code quality, a verification harness for verified behaviour, an independent LLM reviewer that exchanges findings and revised changes with an implementer agent, and self-evolving artefacts that an LLM updates to keep agent guidance current. A person focuses on higher-level work and remains available for oversight."}
+![](media/constituents-of-success.webp){.illustration width="2166" height="703" fig-alt="An equation shows four safeguards adding up to low-touch feature delivery: quality gates for high code quality, a verification harness for verified behaviour, an independent LLM reviewer that exchanges findings and revised changes with an implementer agent, and self-evolving artefacts that an LLM updates to keep agent guidance current. A person focuses on higher-level work and remains available for oversight."}
 
 ::: {.source}
 OpenAI, [harness engineering](https://openai.com/index/harness-engineering/) ·
@@ -483,7 +483,7 @@ Low-touch delivery does not mean no human oversight. People define the risk boun
 
 [Get one project's factory right, and it can power portfolio-wide automation.]{.lede}
 
-![](media/giga-factory.webp){.illustration width="1665" height="890" fig-alt="An unattended background daemon uses a clock and gear to scan a portfolio and select one due prompt. It sends the prompt into a clearly drawn software factory inside one project. On its conveyor, an artefact-adjustment station labelled Adjust skills & AGENTS.md feeds the coding agent; a gold feedback loop from quality gates and the LLM reviewer returns to this station so faulty guidance can be corrected. A verification harness checks the change, and a verified pull request goes to a human maintainer. Other projects wait for their turn."}
+![](media/giga-factory.webp){.illustration width="1714" height="887" fig-alt="An unattended background daemon uses a clock and gear to scan a portfolio and select one due prompt. It sends the prompt into a clearly drawn software factory inside one project. On its conveyor, an artefact-adjustment station labelled Adjust skills & AGENTS.md feeds the coding agent; a gold feedback loop from quality gates and the LLM reviewer returns to this station so faulty guidance can be corrected. A verification harness checks the change, and a verified pull request goes to a human maintainer. Other projects wait for their turn."}
 
 ::: {.source}
 [llm-dependabot](https://github.com/IndrajeetPatil/llm-dependabot) · [architecture](https://github.com/IndrajeetPatil/llm-dependabot/blob/main/docs/architecture.md)
