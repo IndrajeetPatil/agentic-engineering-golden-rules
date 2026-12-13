@@ -292,16 +292,18 @@ This degradation is called context rot. It is a reason to manage the information
 
 ## Maintain session hygiene {#maintain-session-hygiene-in-practice data-kicker="Rule 05 · In practice"}
 
-[Keep each context focused, and save what should outlast the session.]{.lede}
+[Less noise, better recall.]{.lede}
 
-![](media/session-hygiene.webp){.illustration width="1791" height="868" fig-alt="Three practices keep context useful: a focused task can share coherent notes with a related follow-up; parallel tasks A and B work in separate Git worktrees; durable conventions, decisions, and lessons are saved in AGENTS.md for future sessions. Each panel concludes: less noise, better recall."}
+![](media/session-hygiene.webp){.illustration width="1862" height="749" fig-alt="Four practices keep context useful: a focused task shares coherent context with a related follow-up; parallel tasks use separate Git worktrees; durable conventions, decisions, and lessons are saved in AGENTS.md; the main agent delegates bounded tasks to subagents with separate context and receives concise findings to keep its own context lean."}
 
 ::: {.source}
-Anthropic, [Claude Code best practices](https://code.claude.com/docs/en/best-practices) · [Git worktrees](https://git-scm.com/docs/git-worktree)
+Anthropic, [context engineering](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) · [Git worktrees](https://git-scm.com/docs/git-worktree)
 :::
 
 ::: {.notes}
 Keep a session focused by default, while allowing a closely related follow-up to use context that is still coherent and useful. Separate parallel tasks into Git worktrees so each has its own working directory. Save durable conventions, decisions, and lessons in repository guidance such as `AGENTS.md` so they do not have to be reconstructed from old chat history.
+
+Spawn subagents for bounded research or implementation tasks. Let them do detailed exploration in their own context windows and return concise findings, relevant evidence, and unresolved questions. This keeps intermediate tool output and dead ends out of the main agent’s context while preserving what it needs to decide and integrate the work. Git worktrees isolate files; subagents isolate context. Use both when parallel tasks need both kinds of isolation.
 
 These habits reduce unrelated and contradictory material in the active context, helping the agent retrieve the information that matters to the current task.
 :::
