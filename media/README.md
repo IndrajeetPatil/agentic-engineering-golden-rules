@@ -14,7 +14,7 @@ slide layout and palette are specified in [DESIGN.md](../DESIGN.md).
    text, and gold for hairlines and arrows only. Match the brightness of
    `agent-autonomy.webp`.
 
-3. **Style:** match `devex-agentex.webp`, `one-command-setup.webp`,
+3. **Style:** match `developer-experience.webp`, `developer-experience.webp`,
    `session-hygiene.webp`, and `know-thy-tools.webp`: restrained editorial pen
    and ink, square-cornered panels, sparse shading, and no painterly or
    photoreal scenes, saturated colour, dark backgrounds, emoji, logos, or
@@ -44,8 +44,8 @@ All slide illustrations use built-in image generation and a shared editorial
 style. `agent-autonomy.webp` sets the canvas and panel brightness for every
 asset: a bright ivory (`#fdfaf3`) canvas and very pale warm-stone (`#e9e5db`)
 panels with subtle contrast. Keep large background fills light; reserve other
-colours for small semantic accents. `devex-agentex.webp`,
-`one-command-setup.webp`, `session-hygiene.webp`, and `know-thy-tools.webp`
+colours for small semantic accents. `developer-experience.webp`,
+`developer-experience.webp`, `session-hygiene.webp`, and `know-thy-tools.webp`
 guide the remaining visual style for new and restyled art.
 The quality-gates practice example shows an agent repeating strict checks
 until they pass, then handing the change to a human reviewer. Context rot and
@@ -82,7 +82,7 @@ rays anywhere in the output.
 
 | Asset | Asset-specific constraint |
 | --- | --- |
-| `one-command-setup.webp` | Remove the gold rays around the happy human's raised thumb and the happy robot's head and thumb. Preserve the left panel's question marks and complete ten-step checklist. |
+| `developer-experience.webp` | Remove the gold rays around the happy human's raised thumb and the happy robot's head and thumb. Preserve the left panel's question marks and complete ten-step checklist. |
 | `deterministic-tooling.webp` | Remove the gold rays around the calm robot's head. Preserve the left panel's question marks, tangled cables, dashed arrows, and examples, all seven harness labels, and every output card, including human review. |
 | `context-rot.webp` | Remove the gold rays beside the left robot and above the current-requirement card, and the black rays beside the right robot. Preserve the question mark, battery gauge, percentages, arrows, cards, and labels. |
 | `session-hygiene.webp` | Remove the gold rays around the left speech bubble and the middle and right robots. Preserve workflow arrows, braces beneath panels, all three panels, and their labels. |
@@ -366,7 +366,7 @@ editorial pen-and-ink linework, serif headings, and sans-serif labels.
 For existing rule artwork being restyled, supply the previous version as
 image 1 (edit target) and use the other illustrations named below as style
 references, excluding the edit target itself. For new art, use
-`devex-agentex.webp`, `one-command-setup.webp`, `session-hygiene.webp`, and
+`developer-experience.webp`, `developer-experience.webp`, `session-hygiene.webp`, and
 `know-thy-tools.webp` as style references only; the social card remains a
 palette and typography reference when useful. Apply this shared style prompt
 followed by the asset-specific instructions below.
@@ -375,10 +375,18 @@ followed by the asset-specific instructions below.
 Restyle into the deck's restrained editorial illustration style shown in the four supplied reference images: a flat, bright ivory #fdfaf3 canvas, light warm-stone #e9e5db panels, fine near-black #141414 pen-and-ink linework, restrained gold #dac284 hairlines and accents, and dark brown #7d6020 only for readable emphasis. Keep every canvas and large panel background light so the artwork pops against the slide; never use a dark or brown-dominant background. Use elegant Bodoni/Didot-like serif headings, legible Montserrat-like labels, simple friendly human and robot figures, sparse shading, and generous whitespace. Match the references' line weight, palette, panel geometry, and visual simplicity. Avoid painterly or photoreal scenes, heavy washes, rounded peach panels, decorative green checks, gradients, glossy 3D, heavy shadows, and excessive decoration. Never include decorative whiskers, attention rays, sparkles, or radiating accent strokes around objects; keep only meaningful contours, connectors, and arrows. Keep the original conceptual message and visual metaphor. Do not repeat the slide title or subtitle verbatim. Keep any useful bottom caption unboxed and unflanked by rules. Landscape 16:9 composition. No watermark.
 ```
 
-## devex-agentex.webp
+## developer-experience.webp
+
+This illustration combines the shared developer-experience principles with
+the practical setup example: a ten-step checklist compared with one
+`AGENTS.md` instruction, `run make setup`.
 
 ```text
-Redesign image 1 with a central well-designed codebase, a human on the left and a coding agent on the right, both connected to the same repository. Surround it with five orderly panels labelled exactly "Clear structure", "One-command workflows", "Deterministic QA", "Living documentation", "Modular design". Supporting labels respectively "Folders · names · boundaries", "Setup · format · lint · test", "Formatters · linters · types · tests", "README · conventions · examples", "Small units · clear interfaces". Bottom line "Speed · Quality · Trust". Label human and agent "Humans" and "Coding agents". Avoid tiny simulated code or long paragraphs. Preserve the five properties and shared-benefit meaning.
+Create one new landscape 16:9 presentation illustration combining the developer-experience principles with the practical setup example. Use a bright ivory canvas (#fdfaf3), pale warm-stone panels (#e9e5db), fine near-black pen-and-ink linework, restrained gold hairlines and accents (#dac284), square corners, editorial Bodoni/Didot-like serif headings, readable Montserrat-like sans-serif labels, and generous whitespace. No decorative rays, sparkles, gradients, heavy shadows, watermark, title, or footer slogan.
+
+At the top, show a human developer on the left and a friendly coding-agent robot on the right connected to one well-designed codebase in the centre. Show five labelled properties in a compact, legible arrangement: “Clear structure” (Folders · names · boundaries), “One-command workflows” (Setup · format · lint · test), “Deterministic QA” (Formatters · linters · types · tests), “Living documentation” (README · conventions · examples), and “Modular design” (Small units · clear interfaces). Add “Speed · Quality · Trust” as the shared outcome.
+
+In two adjacent lower panels, preserve the practical example. The left panel, “Manual setup”, shows a project setup sheet with a ten-step checklist, and a confused human and agent. The right panel, “One command”, shows an AGENTS.md document containing exactly “run make setup”, and the same human and agent looking confident. Make the contrast clear and keep all content legible at presentation size. Simplify small supporting details rather than overcrowding the layout.
 ```
 
 ## deterministic-tooling.webp
@@ -542,19 +550,6 @@ brown-dominant fills, bright colours, decorative rays, sparkles,
 coffee mugs, or watermark.
 ```
 
-## one-command-setup.webp
-
-Use `devex-agentex.webp`, `one-command-setup.webp`, `session-hygiene.webp`,
-and `know-thy-tools.webp` as the shared visual references. The social card is
-an optional palette and typography reference. Generate a new image with the
-following prompt.
-
-```text
-Use case: productivity-visual. Asset type: two-panel presentation illustration for "Improve developer experience: in practice". Use `devex-agentex.webp`, `session-hygiene.webp`, and `know-thy-tools.webp` as visual references only; use the social card only as a supplementary palette and typography reference. Create a NEW landscape 16:9 illustration matching their airy ivory and stone backgrounds, near-black fine pen-and-ink linework, restrained gold accents, simple friendly figures, square light panels, Bodoni/Didot-like serif headings, and readable Montserrat-like sans-serif body text. Avoid painterly rendering, rounded peach panels, bright decorative colours, glossy 3D, gradients, and watermark.
-Primary message: a detailed manual project-setup procedure is confusing for both a human developer and a coding agent; encapsulating that procedure in make setup gives both the same simple, reliable entry point.
-Composition: two equal side-by-side panels. At LEFT, heading exactly "Manual setup". A large project instruction sheet labelled exactly "Project setup" shows this detailed numbered checklist in readable dark text: "1. Install the required runtime", "2. Create a virtual environment", "3. Install project dependencies", "4. Configure environment variables", "5. Install the Git hooks", "6. Start the local services", "7. Apply database migrations", "8. Load development fixtures", "9. Check tool versions", "10. Verify the setup". Below or beside the sheet, a human developer and a friendly small robot coding agent BOTH visibly look confused and overwhelmed: furrowed brows, puzzled expressions, a few subtle question marks. At RIGHT, heading exactly "One command". Show ONE clean document labelled exactly "AGENTS.md". That document has only ONE instruction, exactly "run `make setup`". Render make setup in very legible monospace, with the lowercase word run before it; the backticks may be literal Markdown characters because this is a Markdown instruction file. No other instructions, code, checklist, or labels inside the right document. Below or beside it, the SAME human developer and the SAME robot BOTH visibly happy, relaxed, and confident, smiling with a small celebratory thumbs-up gesture. Make the contrast between both pairs of expressions unmistakable, while retaining professional editorial restraint. Keep all four characters large enough to read from the back of a room. Warm stone panels on flat ivory #fdfaf3; near-black #141414 text; gold #dac284 for fine borders and separators and dark brown #7d6020 for occasional emphasis. Text must be accurate and clear. Do not add Makefile source code, terminal code blocks, additional commands, overall slide title, a footer slogan, decorative whiskers, attention rays, or sparkles. Express confidence through the characters, without radiating accent strokes.
-```
-
 ## guardrails-autonomy.webp
 
 Two examples show infrastructure enforcing autonomy boundaries: a protected
@@ -594,7 +589,7 @@ examples, not an exhaustive or exclusive feature comparison.
 ```text
 Use case: productivity-visual.
 Asset type: landscape 16:9 illustration for the "Know thy tools" slide in an engineering presentation.
-Input images: `devex-agentex.webp`, `one-command-setup.webp`, and `session-hygiene.webp` are style references only; the social card is an optional typography and palette reference. Create NEW content, do not reproduce their wording or subjects.
+Input images: `developer-experience.webp`, `developer-experience.webp`, and `session-hygiene.webp` are style references only; the social card is an optional typography and palette reference. Create NEW content, do not reproduce their wording or subjects.
 Primary request: an elegant, memorable illustration of three example tool affordances users miss: Claude Code CLI voice dictation, Codex CLI built-in image generation, and GitHub Copilot CLI computer use. Exactly one capability per product, plus an ellipsis suggesting more to discover. Illustrate meaningful actions, not a feature table.
 
 Style: refined pen-and-ink editorial illustration. Flat ivory #fdfaf3 canvas, warm stone #e9e5db square panels, near-black #141414 text and linework. Restrained gold #dac284 for thin borders and dividers only, dark brown #7d6020 for readable occasional emphasis text. Bodoni/Didot high-contrast serif headings and Montserrat-like sans-serif body. Spacious layout with square corners. Friendly small robot consistent with the supplied style references. No official product logos, bright colours, gradients, glossy 3D, tiny paragraphs, or watermarks.
@@ -677,7 +672,7 @@ selected artwork. Re-run `just axe` after changing slide markup.
 ## Additional rule illustrations
 
 Generated with the built-in image-generation tool. For each image below,
-`devex-agentex.webp`, `one-command-setup.webp`, `session-hygiene.webp`, and
+`developer-experience.webp`, `developer-experience.webp`, `session-hygiene.webp`, and
 `know-thy-tools.webp` are the shared visual references; the social card is an
 optional typography and palette reference. All are references only; the
 outputs depict new advice. Complete prompts follow.
@@ -687,7 +682,7 @@ outputs depict new advice. Complete prompts follow.
 ```text
 Use case: productivity-visual.
 Asset type: NEW landscape 16:9 editorial illustration for a Quarto presentation slide about preparing a codebase before introducing coding agents.
-Use `devex-agentex.webp`, `one-command-setup.webp`, `session-hygiene.webp`, and `know-thy-tools.webp` as style references only. The title card is an optional typography and palette reference. Create new artwork; do not copy reference compositions or wording.
+Use `developer-experience.webp`, `developer-experience.webp`, `session-hygiene.webp`, and `know-thy-tools.webp` as style references only. The title card is an optional typography and palette reference. Create new artwork; do not copy reference compositions or wording.
 
 Primary request: show that a coding agent amplifies the patterns it finds in a repository, so people should improve and clarify those patterns before scaling agent use. Make the causal point immediately legible: inconsistent conventions, duplication, shortcuts, and weak checks get repeated; clear conventions, coherent modules, and reliable checks give the agent a sound pattern to follow. Show human preparation first, then agent work.
 
@@ -706,7 +701,7 @@ Final built-in image edit: remove the bottom caption and balance the ivory margi
 ### define-done.webp
 
 ```text
-Use case: productivity-visual. Asset type: NEW landscape 16:9 presentation illustration, about 1672 by 941 px. Use `devex-agentex.webp`, `one-command-setup.webp`, `session-hygiene.webp`, and `know-thy-tools.webp` as style references only, never as edit targets. Refined editorial infographic: flat ivory #fdfaf3 canvas, warm stone #e9e5db square panels, near-black #141414 text and fine hand-drawn linework. Restrained gold #dac284 for hairline borders and accents, dark brown #7d6020 for optional readable emphasis. Bodoni/Didot-like serif panel headings, Montserrat-like sans-serif labels. Spacious professional composition, friendly small robot and human consistent with the references. Sparse shading; no painterly or photoreal scenes, bright colours, gradients, glossy 3D, rounded peach panels, heavy shadows, watermark, slide number, or redundant overall slide title. Text must be exact and comfortably legible when shown at 880 px wide.
+Use case: productivity-visual. Asset type: NEW landscape 16:9 presentation illustration, about 1672 by 941 px. Use `developer-experience.webp`, `developer-experience.webp`, `session-hygiene.webp`, and `know-thy-tools.webp` as style references only, never as edit targets. Refined editorial infographic: flat ivory #fdfaf3 canvas, warm stone #e9e5db square panels, near-black #141414 text and fine hand-drawn linework. Restrained gold #dac284 for hairline borders and accents, dark brown #7d6020 for optional readable emphasis. Bodoni/Didot-like serif panel headings, Montserrat-like sans-serif labels. Spacious professional composition, friendly small robot and human consistent with the references. Sparse shading; no painterly or photoreal scenes, bright colours, gradients, glossy 3D, rounded peach panels, heavy shadows, watermark, slide number, or redundant overall slide title. Text must be exact and comfortably legible when shown at 880 px wide.
 Primary request: illustrate defining observable success BEFORE delegating and then gathering relevant evidence. Three equal square-corner panels side by side, each with one elegant serif heading and an expressive scene.
 LEFT heading exactly "State the outcome". A human hands a brief to a robot. Three large labels on brief exactly "Goal", "Constraints", "What stays unchanged". Caption exactly "Give a target, not a script".
 CENTRE heading exactly "Choose the evidence". Three neatly aligned line-drawn objects: a bug with a before-and-after test report, a browser window with a human interacting with it, and a stopwatch beside two benchmark traces. Three short captions exactly "Bug: reproduce, then fix", "UI: inspect the interaction", "Performance: measure". No fabricated numbers.

@@ -202,30 +202,20 @@ This foundation leads directly to the next two rules. First, improve developer e
 
 [If humans hunt for context, agents burn tokens too.]{.lede}
 
-![](media/devex-agentex.webp){.illustration width="1572" height="831" fig-alt="Editorial infographic: a human and a coding agent connect to the same well-designed codebase. Five panels identify clear structure (folders, names, boundaries), one-command workflows (setup, format, lint, test), deterministic QA (formatters, linters, types, tests), living documentation (README, conventions, examples), and modular design (small units, clear interfaces). Shared outcomes are speed, quality, and trust."}
-
-::: {.notes}
-With a sound codebase in place, DevEx equals AgentEx: what makes the repository easy for humans makes it cheaper and safer for agents to work in.
-
-If developers need to hunt through unclear documentation, inconsistent commands, or hidden conventions, agents will struggle too. They burn tokens, make assumptions, or ask for more context. The next rule makes the quality expectations in those shared workflows repeatable with deterministic checks and fast feedback.
-:::
-
-## Improve developer experience {#improve-developer-experience-in-practice data-kicker="Rule 02 · In practice"}
-
-[One setup command. The same starting point for humans and agents.]{.lede}
-
-![](media/one-command-setup.webp){.illustration width="1697" height="927" fig-alt="Two-panel illustration: on the left, a detailed ten-step project setup checklist leaves both a human developer and a coding agent confused. On the right, AGENTS.md contains a single instruction, run make setup, and the same human and agent are happy. The command encapsulates the setup procedure behind one shared entry point."}
+![](media/developer-experience.webp){.illustration width="1672" height="941" fig-alt="A human developer and coding agent connect to one well-designed codebase. Five panels show clear structure, one-command workflows, deterministic QA, living documentation, and modular design, leading to speed, quality, and trust. Below, a ten-step manual setup checklist confuses both a human and an agent, while an AGENTS.md instruction to run make setup gives them one shared, clear starting point."}
 
 ::: {.source}
 [AGENTS.md convention](https://agents.md/)
 :::
 
 ::: {.notes}
-A long setup checklist asks every developer and agent to reconstruct the procedure: install the runtime, create an environment, install dependencies, configure variables, install hooks, start services, apply migrations, load fixtures, and verify the result.
+With a sound codebase in place, what makes the repository easy for humans makes it cheaper and safer for agents to work in. Clear structure, one-command workflows, deterministic QA, living documentation, and modular design support speed, quality, and trust.
 
-Capture that procedure in a maintained setup command. Then AGENTS.md can point to one starting instruction: run `make setup`. Humans use the same command.
+If developers need to hunt through unclear documentation, inconsistent commands, or hidden conventions, agents will struggle too. They burn tokens, make assumptions, or ask for more context. A long setup checklist has the same problem: every developer and agent must reconstruct the procedure, from installing the runtime and dependencies to starting services and verifying the result.
 
-The work still happens; the command owns the sequence, checks prerequisites, and reports useful errors. Keep the implementation reproducible and the instruction current so neither humans nor agents have to guess the next step.
+Capture the sequence in a maintained setup command. Then AGENTS.md can point to one starting instruction: run `make setup`. Humans use the same command.
+
+The command owns the sequence, checks prerequisites, and reports useful errors. Keep it reproducible and the instruction current so neither humans nor agents have to guess the next step. The next rule makes the quality expectations in shared workflows repeatable with deterministic checks and fast feedback.
 :::
 
 ## Set deterministic quality gates {data-kicker="Rule 03"}
