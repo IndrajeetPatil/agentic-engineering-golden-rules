@@ -33,7 +33,11 @@ format:
 execute:
   echo: true
   eval: false
-keywords: ["agentic-engineering", "coding-agents", "software-engineering", "ai-assisted-development"]
+keywords:
+  - "agentic-engineering"
+  - "coding-agents"
+  - "software-engineering"
+  - "ai-assisted-development"
 description-meta: "Golden rules for agentic engineering: how to use coding agents to boost productivity without compromising quality. Ten rules covering codebase readiness, developer experience, deterministic quality gates, acceptance criteria, context, tools, self-evolving agentic artefacts, workflow automation, delivery bottlenecks, and autonomy matched to the work."
 license: "CC0 1.0 Universal"
 pagetitle: "Golden Rules for Agentic Engineering"
